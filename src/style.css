@@ -1,0 +1,28 @@
+@import "tailwindcss";
+body{
+  margin:0;
+  overflow-x:hidden;
+  font-family:"Poppins",sans-serif;
+
+  background: linear-gradient(
+    -45deg,
+    #302b63 0%,
+    #08bf8f 55%,
+    #1cd8d2 100%
+  );
+
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove{
+  0%{
+    background-position:0% 50%;
+  }
+  50%{
+    background-position:100% 50%;
+  }
+  100%{
+    background-position:0% 50%;
+  }
+}
